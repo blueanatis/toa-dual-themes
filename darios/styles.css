@@ -1,0 +1,198 @@
+/* define color variables */
+:root {
+    --bg: #040C0E;
+    --teal: #3C98AC;
+    --red: #EA6756;
+    --grey: #838788;
+}
+
+/* basics */
+html {
+    font-family: 'Libre Franklin', sans-serif;
+    font-style: normal;
+    font-size: 12px;
+}
+
+body {
+    background-color: var(--bg);
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* circle animations */
+/* stolen from: https://github.com/baunov/gradients-bg/tree/main */
+@keyframes moveInCircle {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes decSize {
+  0% {
+    width: 100%;
+  }
+  50% {
+    width: 95%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes incSize {
+  0% {
+    width: 100%;
+  }
+  50% {
+    width: 110%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* background */
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    filter: blur(8px);
+    transform: scale(1.02);
+}
+
+/* grad1: upper red circle */
+#grad1 {
+    position: absolute;
+    background: radial-gradient(circle, var(--red) 0%, transparent 70%);
+
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    opacity: 0.35;
+
+    top: -80%;
+    left: -10%;
+
+    transform-origin: 47% 47%;
+    animation: moveInCircle 40s ease-in-out infinite forwards;
+}
+
+/* grad2: lower teal circle */
+#grad2 {
+    position: absolute;
+    background: radial-gradient(circle, var(--teal) 0%, transparent 50%);
+
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    opacity: 0.65;
+
+    top: 10%;
+    left: -30%;
+
+    animation: decSize 30s ease-in-out infinite forwards;
+}
+
+/* grad3: right teal circle */
+#grad3 {
+    position: absolute;
+    background: radial-gradient(circle, var(--teal) 0%, transparent 25%);
+
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    opacity: 0.65;
+
+    top: 0%;
+    left: 65%;
+
+    animation: decSize 20s ease-in-out infinite forwards;
+}
+
+/* grad4: bruno bounce */
+#grad4 {
+    position: absolute;
+    background: radial-gradient(circle, #602884 0%, transparent 45%);
+    mix-blend-mode: hard-light;
+
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    opacity: 0.30;
+
+    top: 20%;
+    left: -45%;
+
+    animation: incSize 20s ease-in-out infinite forwards;
+}
+
+/* grad5: bottom red circle */
+#grad5 {
+    position: absolute;
+    background: radial-gradient(circle, var(--red) 0%, transparent 50%);
+
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    opacity: 0.35;
+
+    top: 40%;
+    left: 70%;
+
+    transform-origin: 52% 52%;
+    animation: moveInCircle 15s ease-in-out infinite forwards;
+}
+
+/* page setup */
+.page {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    gap: 3rem;
+    background-color: transparent;
+}
+
+.sidebar-div {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 50%;
+    min-height: 100vh;
+    padding-top: 36px;
+}
+
+.posts-div {
+    flex: 1;
+    min-width: 0;
+    background-color: blue
+}
+
+/* sidebar div styling */
+
+.sidebar-div p {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--red);
+}
+
+.sidebar-div img {
+    position: relative;
+    display: block;
+    bottom: 0;
+    width: 100%;
+}
