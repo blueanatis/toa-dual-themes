@@ -2,6 +2,7 @@
 <html lang="en">
 
 <!-- HEAD START -->
+
 <head>
 
     <meta charset="utf-8">
@@ -12,45 +13,410 @@
     <!-- import font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-        
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- import icons -->
+    <link href="https://iconsax.gitlab.io/i/icons.css" rel="stylesheet">
+
     <!-- html generic setup for blog -->
     <title>{Title}</title>
     <link rel="shortcut icon" href="{Favicon}">
     <link rel="alternate" type="application/rss+xml" href="{RSS}">
-    <meta name="description" content="{MetaDescription}"/>
-       
+    <meta name="description" content="{MetaDescription}" />
+
     <!-- variables -->
 
 </head>
 
 <!-- BODY START -->
+
 <body>
 
-<div class="bg">
+    <div class="bg">
         <div id="grad1"> </div>
         <div id="grad2"> </div>
         <div id="grad3"> </div>
         <div id="grad4"> </div>
         <div id="grad5"> </div>
-</div>
+    </div>
 
-<div class="page">
-    
-    <!-- sidebar with graphic -->
-    <div class="sidebar-div"> 
-        <p>{Description}</p>
-        <img src="assets/darios-clean.png">
-    </div> <!-- end for class: sidebar-div -->
+    <div class="page">
 
-    <!-- main div with posts / content -->
-    <div class="posts-div">
-        <div class="post">
-            <p>hi</p>
-        </div>
-    </div> <!-- end for class: posts-div -->
+        <!-- sidebar with graphic -->
+        <div class="sidebar-div">
+            <p>{Description}</p>
+            <div class="graphic">
+                <img class="darios" src="assets/darios-clean.png">
+                <div class="buttons-div">
+                    <div class="main-moon">
+                        <div id="main-moon-bg"> </div>
+                        <img class="tt-bind" id="moon-button" src="assets/primary-moon.png">
+                    </div>
+                    <div class="tooltip">
+                        open menu
+                    </div>
 
-</div> <!-- end for class: page -->
+                    <div class="moon-1">
+                        <div id="moon-bg"> </div>
+                        <img class="tt-bind" id="moon-img-1" src="assets/secondary-moon.png">
+                    </div>
+                    <div class="tooltip">
+                        link 1
+                    </div>
+
+                    <div class="moon-2">
+                        <div id="moon-bg"> </div>
+                        <img class="tt-bind" id="moon-img-2" src="assets/secondary-moon.png">
+                    </div>
+                    <div class="tooltip">
+                        link 2
+                    </div>
+                    <div class="moon-3">
+                        <div id="moon-bg"> </div>
+                        <img class="tt-bind" id="moon-img-3" src="assets/secondary-moon.png">
+                    </div>
+                    <div class="tooltip">
+                        link 3
+                    </div>
+                    <div class="moon-4">
+                        <div id="moon-bg"> </div>
+                        <img class="tt-bind" id="moon-img-4" src="assets/secondary-moon.png">
+                    </div>
+                    <div class="tooltip">
+                        link 4
+                    </div>
+                </div>
+            </div>
+        </div> <!-- end for class: sidebar-div -->
+
+
+
+        <!-- main div with posts / content -->
+        <div class="posts-div" id="all-posts">
+            <!-- add {block:Posts}-->
+            <div class="post"> <!-- add id="{PostID}"-->
+
+                <!-- photo posts
+            {block:Photo}
+                {LinkOpenTag}
+                        <img src="{PhotoURL-HighRes}" width="100%">
+                {LinkCloseTag}
+            {/block:Photo}
+            
+            video posts
+            {block:Video}
+                {Video-700}
+            {/block:Video}
+            
+            captions
+            {block:caption}
+                {Caption}
+            {/block:caption} -->
+
+                <div class="question">
+                    <div class="q-header">
+                        <a href="tumblr.com"><img class="ask-pfp" src="assets/32x32 - testpfp.jpg"></a>
+                        <!--src={AskerPortraitURL-64}, href={Permalink}-->
+                        <p>someone asks...</p> <!--someone -> {Asker}-->
+                    </div>
+                    <!-- {Question} -->
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam praesentium ipsa quisquam?
+                        Illo dolores minus sit aspernatur doloremque dolor odit provident voluptas reiciendis? Adipisci
+                        cumque veniam necessitatibus nisi voluptate similique!</p>
+                </div>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore possimus
+                    aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                    laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste ipsa?
+                    Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                    reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                    commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque harum
+                    reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                    aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                    officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore! Accusantium
+                    laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam, hic
+                    unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                    similique amet deserunt!</p>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore possimus
+                    aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                    laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste ipsa?
+                    Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                    reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                    commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque harum
+                    reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                    aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                    officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore! Accusantium
+                    laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam, hic
+                    unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                    similique amet deserunt!</p>
+
+            </div>
+
+            <div class="post-info">
+                <div class="tags">
+                    <a>#lorem ipsum dolor sit amet consectetur</a> <a>#adipisicing elit ullam officiis #esse vitae
+                        ipsa</a> <a>#a magni explicabo molestiae facilis reiciendis fugiat recusandae</a> <a>#nisi sunt
+                        autem quia ab dolore omnis aut non?</a>
+                </div>
+                <div class="gen-info">
+                    <div class="gen-text">
+                        <p>pinned</p>
+                        <p>28 dec 26</p>
+                        <p>2 notes</p>
+                    </div>
+                    <div class="gen-icons">
+                        <i class="iconsax tag-icon" icon-name="tag-1"></i>
+                        <i class="iconsax" icon-name="heart"></i>
+                        <i class="iconsax" icon-name="repeat"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="post"> <!-- add id="{PostID}"-->
+
+                <!-- photo posts
+            {block:Photo}
+                {LinkOpenTag}
+                        <img src="{PhotoURL-HighRes}" width="100%">
+                {LinkCloseTag}
+            {/block:Photo}
+            
+            video posts
+            {block:Video}
+                {Video-700}
+            {/block:Video}
+            
+            captions
+            {block:caption}
+                {Caption}
+            {/block:caption} -->
+
+                <div class="question">
+                    <div class="q-header">
+                        <a href="tumblr.com"><img class="ask-pfp" src="assets/32x32 - testpfp.jpg"></a>
+                        <!--src={AskerPortraitURL-64}, href={Permalink}-->
+                        <p>someone asks...</p> <!--someone -> {Asker}-->
+                    </div>
+                    <!-- {Question} -->
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam praesentium ipsa quisquam?
+                        Illo dolores minus sit aspernatur doloremque dolor odit provident voluptas reiciendis? Adipisci
+                        cumque veniam necessitatibus nisi voluptate similique!</p>
+                </div>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore possimus
+                    aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                    laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste ipsa?
+                    Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                    reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                    commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque harum
+                    reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                    aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                    officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore! Accusantium
+                    laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam, hic
+                    unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                    similique amet deserunt!</p>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore possimus
+                    aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                    laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste ipsa?
+                    Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                    reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                    commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque harum
+                    reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                    aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                    officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore! Accusantium
+                    laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam, hic
+                    unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                    similique amet deserunt!</p>
+
+            </div>
+
+            <div class="post-info">
+                <div class="tags">
+                    <a>#lorem ipsum dolor sit amet consectetur</a> <a>#adipisicing elit ullam officiis #esse vitae
+                        ipsa</a> <a>#a magni explicabo molestiae facilis reiciendis fugiat recusandae</a> <a>#nisi sunt
+                        autem quia ab dolore omnis aut non?</a>
+                </div>
+                <div class="gen-info">
+                    <div class="gen-text">
+                        <p>pinned</p>
+                        <p>28 dec 26</p>
+                        <p>2 notes</p>
+                    </div>
+                    <div class="gen-icons">
+                        <i class="iconsax tag-icon" icon-name="tag-1"></i>
+                        <i class="iconsax" icon-name="heart"></i>
+                        <i class="iconsax" icon-name="repeat"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="post"> <!-- add id="{PostID}"-->
+
+                <!-- photo posts
+            {block:Photo}
+                {LinkOpenTag}
+                        <img src="{PhotoURL-HighRes}" width="100%">
+                {LinkCloseTag}
+            {/block:Photo}
+            
+            video posts
+            {block:Video}
+                {Video-700}
+            {/block:Video}
+            
+            captions
+            {block:caption}
+                {Caption}
+            {/block:caption} -->
+
+                <div class="question">
+                    <div class="q-header">
+                        <a href="tumblr.com"><img class="ask-pfp" src="assets/32x32 - testpfp.jpg"></a>
+                        <!--src={AskerPortraitURL-64}, href={Permalink}-->
+                        <p>someone asks...</p> <!--someone -> {Asker}-->
+                    </div>
+                    <!-- {Question} -->
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam praesentium ipsa quisquam?
+                        Illo dolores minus sit aspernatur doloremque dolor odit provident voluptas reiciendis? Adipisci
+                        cumque veniam necessitatibus nisi voluptate similique!</p>
+                </div>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore possimus
+                    aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                    laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste ipsa?
+                    Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                    reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                    commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque harum
+                    reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                    aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                    officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore! Accusantium
+                    laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam, hic
+                    unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                    similique amet deserunt!</p>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore possimus
+                    aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                    laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste ipsa?
+                    Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                    reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                    commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque harum
+                    reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                    aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                    officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore! Accusantium
+                    laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam, hic
+                    unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                    similique amet deserunt!</p>
+
+            </div>
+
+            <div class="post-info">
+                <div class="tags">
+                    <a>#lorem ipsum dolor sit amet consectetur</a> <a>#adipisicing elit ullam officiis #esse vitae
+                        ipsa</a> <a>#a magni explicabo molestiae facilis reiciendis fugiat recusandae</a> <a>#nisi sunt
+                        autem quia ab dolore omnis aut non?</a>
+                </div>
+                <div class="gen-info">
+                    <div class="gen-text">
+                        <p>pinned</p>
+                        <p>28 dec 26</p>
+                        <p>2 notes</p>
+                    </div>
+                    <div class="gen-icons">
+                        <i class="iconsax tag-icon" icon-name="tag-1"></i>
+                        <i class="iconsax" icon-name="heart"></i>
+                        <i class="iconsax" icon-name="repeat"></i>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- end for class: posts-div -->
+
+    </div> <!-- end for class: page -->
+
+    <!-- accordion for tags -->
+    <script>
+
+        var tagAcc = document.getElementsByClassName("tag-icon");
+        var i;
+
+        for (i = 0; i < tagAcc.length; i++) {
+            tagAcc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                let panel = this.closest(".post-info").querySelector(".tags");
+
+                if (panel.style.maxHeight) {
+                    panel.style.maxHeight = null;
+                    panel.style.marginTop = "0px";
+                    panel.style.marginBottom = "0px";
+                    this.style.color = "var(--grey)";
+                } else {
+                    panel.style.maxHeight = panel.scrollHeight + "px";
+                    panel.style.marginTop = "1.7rem";
+                    panel.style.marginBottom = "-0.8rem";
+                    this.style.color = "var(--red)";
+                }
+            });
+        }
+
+    </script>
+
+    <!-- responsive moon buttons -->
+    <script>
+
+        const mainMoon = document.querySelector(".main-moon");
+        const moonGrad = document.getElementById("main-moon-bg");
+        const mainMoonButton = document.getElementById("moon-button");
+
+        const moonOne = document.querySelector(".moon-1");
+        const moonTwo = document.querySelector(".moon-2");
+        const moonThree = document.querySelector(".moon-3");
+        const moonFour = document.querySelector(".moon-4");
+
+        mainMoonButton.addEventListener("click", function () {
+            mainMoon.classList.toggle("menu");
+            moonGrad.classList.toggle("menu");
+
+            moonOne.classList.toggle("vis");
+            moonTwo.classList.toggle("vis");
+            moonThree.classList.toggle("vis");
+            moonFour.classList.toggle("vis");
+        })
+
+    </script>
+
+    <!-- tooltips for moons -->
+    <script>
+        var tooltip = document.getElementsByClassName("tooltip");
+        var triggers = document.getElementsByClassName("tt-bind");
+        const buttonsDiv = document.querySelector(".buttons-div");
+
+        for (i = 0; i < triggers.length; i++) {
+
+            triggers[i].addEventListener("mouseenter", function () {
+                let tooltipFinal = this.parentElement.nextElementSibling;
+                tooltipFinal.classList.add("show");
+            });
+
+            triggers[i].addEventListener("mousemove", function (e) {
+                let tooltipFinal = this.parentElement.nextElementSibling;
+                tooltipFinal.style.transform = `translate(${e.clientX + 12}px, ${e.clientY + 12}px)`;
+            });
+
+            triggers[i].addEventListener("mouseleave", function () {
+                let tooltipFinal = this.parentElement.nextElementSibling;
+                tooltipFinal.classList.remove("show");
+            });
+        };
+
+        const firstTooltip = document.querySelector(".tooltip");
+        const firstTrigger = document.querySelector(".tt-bind");
+
+        firstTrigger.addEventListener("click", function() {
+            firstTooltip.textContent = firstTooltip.textContent === "close menu" ? "open menu" : "close menu";
+        });
+    </script>
 
 </body>
 
