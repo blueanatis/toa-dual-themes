@@ -30,6 +30,19 @@ p {
   line-height: 1.3em;
 }
 
+h1 {
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--grey);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+h2, h3 {
+  font-size: 1.5rem;
+  color: var(--grey);
+}
+
 /* circle animations */
 /* stolen from: https://github.com/baunov/gradients-bg/tree/main */
 @keyframes moveInCircle {
@@ -97,6 +110,8 @@ p {
   top: -85%;
   left: -20%;
 
+  transform-origin: 47% 47%;
+  animation: moveInCircle 40s ease-in-out infinite forwards;
 
 }
 
@@ -113,11 +128,8 @@ p {
   top: 10%;
   left: -30%;
 
-  transform-origin: 47% 47%;
-  transform-origin: 47% 47%;
-  animation: moveInCircle 40s ease-in-out infinite forwards;
-  animation: moveInCircle 40s ease-in-out infinite forwards;
   transform-origin: 52% 52%;
+  animation: moveInCircle 40s ease-in-out infinite forwards;
 }
 
 /* grad3: right teal circle */
@@ -132,8 +144,6 @@ p {
 
   top: 0%;
   left: 60%;
-
-  animation: decSize 20s ease-in-out infinite forwards;
 }
 
 /* grad4: bruno bounce */
@@ -149,7 +159,6 @@ p {
 
   top: 20%;
   left: -45%;
-  animation: incSize 20s ease-in-out infinite forwards;
 }
 
 /* grad5: bottom red circle */
@@ -164,9 +173,6 @@ p {
 
   top: 40%;
   left: 60%;
-
-  transform-origin: 52% 52%;
-  animation: moveInCircle 15s ease-in-out infinite forwards;
 }
 
 /* page setup */
@@ -193,11 +199,47 @@ p {
 
 .posts-div {
   flex: 1;
-  min-width: 0;
+  display: flex;
+  flex-direction: column;
   padding-top: 5%;
   padding-right: 5%;
-  height: 80%;
+  height: 100%;
+  gap: 2rem;
+}
+
+#all-posts {
+  height: 77%;
+  min-width: 0;
   overflow-y: auto;
+}
+
+.pagination {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  height: 3rem;
+  width: 30%;
+  margin: 0 auto;
+}
+
+.pagination i,
+.pagination p {
+  flex: 1;
+  min-width: 0;
+  color: var(--red);
+}
+
+.pagination i {
+  font-size: 1.7rem;
+  -webkit-text-stroke: 1px currentColor; 
+  transition: all 0.3s ease-out;
+}
+
+.pagination i:hover {
+  color: var(--grey);
+  -webkit-text-stroke: 1px currentColor; 
+  cursor: pointer;
 }
 
 /* sidebar div styling */
@@ -240,7 +282,7 @@ p {
 
   100% {
     transform:
-      translateY(-10%) rotate(3deg);
+      translateY(-10%) rotate(-5deg);
   }
 }
 
@@ -266,8 +308,8 @@ p {
 
 .main-moon {
   position: absolute;
-  width: 40%;
-  height: 40%;
+  width: 32%;
+  height: 32%;
   top: 30%;
   left: 30%;
   transform-origin: 45% 45%;
@@ -275,11 +317,13 @@ p {
   animation-play-state: running;
   z-index: 1000;
   transition: all 2s ease-out;
+  cursor: pointer;
 }
 
 .main-moon.menu {
-  top: 0%;
-  left: 0%;
+  top: 6%;
+  left: 6%;
+  cursor: pointer;
 }
 
 .main-moon img {
@@ -322,7 +366,7 @@ p {
 }
 
 .moon-1 {
-  top: 21%;
+  top: 29%;
   left: 40%;
   animation: upDownBase 3s ease-in-out infinite alternate;
   transition: all 1s ease-out;
@@ -335,7 +379,7 @@ p {
 }
 
 .moon-2 {
-  top: 33%;
+  top: 41%;
   left: 58%;
   animation: upDownBase 3s ease-in-out infinite 0.5s alternate;
   transition: all 1s ease-out 0.3s;
@@ -348,7 +392,7 @@ p {
 }
 
 .moon-3 {
-  top: 51%;
+  top: 59%;
   left: 71%;
   animation: upDownBase 3s ease-in-out infinite 1s alternate;
   transition: all 1s ease-out 0.6s;
@@ -361,7 +405,7 @@ p {
 }
 
 .moon-4 {
-  top: 71%;
+  top: 79%;
   left: 80%;
   animation: upDownBase 3s ease-in-out infinite 1.5s alternate;
   transition: all 1s ease-out 0.9s;
@@ -377,6 +421,7 @@ p {
   opacity: 1;
   visibility: visible;
   animation-play-state: running;
+    cursor: pointer;
 }
 
 #moon-bg {
@@ -407,7 +452,7 @@ p {
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.5s ease-out;
+  transition: opacity 0.3s ease-out;
 }
 
 .tooltip.show {
@@ -421,6 +466,11 @@ p {
   display: block;
   margin: 0 auto;
   max-width: 100%;
+}
+
+.post img {
+  border-radius: 0.5rem;
+  border: 1px solid var(--teal);
 }
 
 .question {
@@ -480,7 +530,7 @@ p {
 }
 
 .gen-text p,
-a {
+.gen-text a {
   color: var(--red);
   margin: 0;
 }
@@ -499,10 +549,12 @@ a {
 
 .iconsax:hover {
   color: var(--red);
+  cursor: pointer;
 }
 
 .tag-icon:hover {
   color: var(--red);
+  cursor: pointer;
 }
 
 .tags {
@@ -529,7 +581,7 @@ a {
 
   .sidebar-div {
     min-height: 0;
-    max-height: calc(100vw / 1200px * 100%);
+    max-height: calc(100vw / 1300px * 100%);
     flex: 1;
   }
 
@@ -541,6 +593,7 @@ a {
     padding-left: 5%;
     background-color: color-mix(in srgb, var(--bg) 70%, transparent);
     border-top: 0.5rem solid var(--red);
+    max-height: calc((1 - (100vw / 1200px)) * 100%);
   }
 
   #grad1 {
