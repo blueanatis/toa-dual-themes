@@ -499,6 +499,7 @@
             top: 26%;
             left: 45%;
             transition: all 2s ease-out 0.5s;
+            animation-play-state: running;
         }
 
         .moon-2 {
@@ -512,6 +513,7 @@
             top: 38%;
             left: 63%;
             transition: all 2s ease-out 0.8s;
+            animation-play-state: running;
         }
 
         .moon-3 {
@@ -525,6 +527,7 @@
             top: 56%;
             left: 76%;
             transition: all 2s ease-out 1.1s;
+            animation-play-state: running;
         }
 
         .moon-4 {
@@ -538,13 +541,7 @@
             top: 76%;
             left: 85%;
             transition: all 2s ease-out 1.4s;
-        }
-
-        .vis {
-            opacity: 1;
-            visibility: visible;
             animation-play-state: running;
-            cursor: pointer;
         }
 
         #moon-bg {
@@ -749,6 +746,62 @@
         .notes-box img {
             margin-left: 1rem;
             margin-right: 0.5rem;
+        }
+
+        .creds-button {
+            position: absolute;
+            width: 2rem;
+            height: 2rem;
+            bottom: 0;
+            right: 0;
+            background-color: color-mix(in srgb, var(--red) 15%, transparent);
+            border: 0.5px solid var(--red);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            margin-right: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 1s ease-out;
+        }
+
+        .creds-button img {
+            width: 100%;
+        }
+
+        .creds-button:hover {
+            cursor: pointer;
+        }
+
+        .creds {
+            display: grid;
+            align-items: center;
+            position: absolute;
+            width: 8rem;
+            height: 2rem;
+            bottom: 0;
+            right: 0;
+            background-color: color-mix(in srgb, var(--red) 15%, transparent);
+            border: 0.5px solid var(--red);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            margin-right: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 1s ease-out;
+        }
+
+        .creds p, .creds a {
+            font-size: 0.8rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        .vis {
+            opacity: 1;
+            visibility: visible;
+            cursor: pointer;
         }
 
         /* small screen handling */
@@ -1025,6 +1078,18 @@
 
         </div> <!-- end for class: posts-div -->
 
+                <div class="creds-button vis">
+            <img src="https://i.ibb.co/LzZYCBqt/Removal-649.png">
+        </div>
+
+        <div class="creds">
+            <p>art by <a href="https://www.tumblr.com/moonlit-boar" target="_blank"
+                    rel="noopener noreferrer">moonlit-boar</a></p>
+            <p>theme by <a href="https://www.tumblr.com/blueanatis" target="_blank"
+                    rel="noopener noreferrer">blueanatis</a></p>
+        </div>
+
+
     </div> <!-- end for class: page -->
 
     <!-- accordion for tags -->
@@ -1110,6 +1175,24 @@
             firstTooltip.textContent = firstTooltip.textContent === "close menu" ? "open menu" : "close menu";
         });
     </script>
+
+    <!-- credits -->
+    <script>
+        const creditsButton = document.querySelector(".creds-button")
+        const credits = document.querySelector(".creds")
+
+        creditsButton.addEventListener("click", function () {
+            creditsButton.classList.toggle("vis");
+            credits.classList.toggle("vis");
+        });
+
+        credits.addEventListener("click", function () {
+            creditsButton.classList.toggle("vis");
+            credits.classList.toggle("vis");
+        });
+
+    </script>
+
 
 </body>
 
