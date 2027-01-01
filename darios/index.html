@@ -123,6 +123,11 @@
             margin-top: 2rem;
             margin-bottom: 2rem;
         }
+        
+        a h1, h1 a{
+            font-size: 2rem;
+            color: var(--red);
+        }
 
         h2,
         h3 {
@@ -728,14 +733,14 @@
             justify-content: center;
         }
 
-        .keep-reading i {
+        .keep-reading a {
             font-size: 1.3rem;
             color: var(--grey);
             -webkit-text-stroke: 1px currentColor;
             transition: all 0.3s ease-out;
         }
 
-        .keep-reading i:hover {
+        .keep-reading a:hover {
             color: var(--red);
             -webkit-text-stroke: 1px currentColor;
             cursor: pointer;
@@ -953,7 +958,7 @@
                     {/block:RebloggedFrom}
 
                     {block:More}
-                    <a class="keep-reading" href="{Permalink}"><i class="iconsax" icon-name="chevron-down"></a>
+                    <a class="keep-reading" href="{Permalink}">keep reading ></a>
                     {/block:More}
 
                 </div> <!-- end for class: post -->

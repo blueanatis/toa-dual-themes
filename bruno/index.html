@@ -1,41 +1,316 @@
+<!doctype html>
 <html lang="en">
 
 <!-- HEAD START -->
+
 <head>
 
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="text:description" content="description">
+    <meta name="text:link 1" content="">
+    <meta name="text:link 1 description" content="link 1">
+    <meta name="text:link 2" content="">
+    <meta name="text:link 2 description" content="link 2">
+    <meta name="text:link 3" content="">
+    <meta name="text:link 3 description" content="link 3">
+    <meta name="text:link 4" content="">
+    <meta name="text:link 4 description" content="link 4">
 
     <!-- delete later / replace with css directly -->
     <link rel="stylesheet" href="styles.css">
-    
+
+    <!-- import font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- import icons -->
+    <link href="https://iconsax.gitlab.io/i/icons.css" rel="stylesheet">
+
     <!-- html generic setup for blog -->
     <title>{Title}</title>
     <link rel="shortcut icon" href="{Favicon}">
     <link rel="alternate" type="application/rss+xml" href="{RSS}">
+    <meta name="description" content="{MetaDescription}" />
 
-    <meta name="description" content="{MetaDescription}"/>
-       
     <!-- variables -->
 
 </head>
 
 <!-- BODY START -->
+
 <body>
 
-<div class="page">
-    
-    <!-- main div with posts / content -->
-    <div class="posts-div">
-        <div class="post">
-        </div>
-    </div> <!-- end for class: posts-div -->
+    <div class="bg">
+        <div id="grad1"> </div>
+        <div id="grad2"> </div>
+        <div id="grad3"> </div>
+        <div id="grad4"> </div>
+        <div id="grad5"> </div>
+    </div> <!-- end for class: bg -->
 
-    <!-- sidebar with graphic -->
-    <div class="sidebar-div"> 
-        <img src="bruno.png">
-    </div> <!-- end for class: sidebar-div -->
+    <div class="page">
 
-</div> <!-- end for class: page -->
+        <!-- main div with posts / content -->
+        <div class="posts-div">
+            <div id="all-posts">
+                <!-- add {block:Posts}-->
+                <div class="post"> <!-- add id="{PostID}"-->
+
+                    <!-- photo posts
+            {block:Photo}
+                {LinkOpenTag}
+                        <img src="{PhotoURL-HighRes}" width="100%">
+                {LinkCloseTag}
+            {/block:Photo}
+            
+            video posts
+            {block:Video}
+                {Video-700}
+            {/block:Video}
+            
+            captions
+            {block:caption}
+                {Caption}
+            {/block:caption} -->
+
+                    <div class="question">
+
+                        <div class="q-header">
+                            <a href="tumblr.com"><img class="ask-pfp" src="assets/32x32 - testpfp.jpg"></a>
+                            <!--src={AskerPortraitURL-64}, href={Permalink}-->
+                            <p>someone asks...</p> <!--someone -> {Asker}-->
+                        </div>
+
+                        <!-- {Question} -->
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam praesentium ipsa
+                            quisquam?
+                            Illo dolores minus sit aspernatur doloremque dolor odit provident voluptas reiciendis?
+                            Adipisci
+                            cumque veniam necessitatibus nisi voluptate similique!</p>
+                    </div> <!-- end for class: question -->
+
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore
+                        possimus
+                        aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                        laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste
+                        ipsa?
+                        Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                        reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                        commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque
+                        harum
+                        reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                        aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                        officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore!
+                        Accusantium
+                        laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam,
+                        hic
+                        unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                        similique amet deserunt!</p>
+
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae magnam, corrupti quia tempore
+                        possimus
+                        aspernatur in ut laborum a sed rem, illo nihil iusto fugiat minima magni error excepturi quas
+                        laudantium aut iste vel. Quo asperiores accusantium laborum eos rem, quos odit cupiditate iste
+                        ipsa?
+                        Eum impedit cumque itaque esse quam rerum in pariatur alias ipsa distinctio? Architecto
+                        reprehenderit provident molestiae alias odit rerum perferendis eius impedit assumenda. Nostrum,
+                        commodi obcaecati! Voluptatibus sit, maiores rem provident labore laboriosam aliquam. Cumque
+                        harum
+                        reprehenderit eaque accusamus, ullam est quas ut sint consequuntur aut illo sunt perspiciatis
+                        aspernatur quaerat nam voluptas eligendi at magnam distinctio odit. Similique facere earum autem
+                        officiis, in odit, vel amet quasi culpa deleniti reprehenderit sunt, veniam inventore!
+                        Accusantium
+                        laborum nisi minima deleniti ipsa perferendis ea, dolores harum facilis error eligendi, numquam,
+                        hic
+                        unde optio! Ratione beatae, dolores id laboriosam voluptatibus quidem et eum repudiandae error
+                        similique amet deserunt!</p>
+
+                </div> <!-- end for class: post -->
+
+                <div class="post-info">
+
+                    <div class="tags">
+                        <a>#lorem ipsum dolor sit amet consectetur</a> <a>#adipisicing elit ullam officiis #esse vitae
+                            ipsa</a> <a>#a magni explicabo molestiae facilis reiciendis fugiat recusandae</a> <a>#nisi
+                            sunt
+                            autem quia ab dolore omnis aut non?</a>
+                    </div>
+
+                    <div class="gen-info">
+                        <div class="gen-text">
+                            <p>pinned</p>
+                            <p>28 dec 26</p>
+                            <p>2 notes</p>
+                        </div>
+                        <div class="gen-icons">
+                            <i class="iconsax tag-icon" icon-name="tag-1"></i>
+                            <i class="iconsax" icon-name="heart"></i>
+                            <i class="iconsax" icon-name="repeat"></i>
+                        </div>
+                    </div>
+
+                </div> <!-- end for class: post-info -->
+
+            </div> <!-- end for id: all-posts -->
+
+            <div class="pagination">
+                <i class="iconsax" icon-name="chevron-left"></i>
+                <p>1 of 1</p>
+                <i class="iconsax" icon-name="chevron-right"></i>
+            </div>
+
+        </div> <!-- end for class: posts-div -->
+
+                <!-- sidebar with graphic -->
+        <div class="sidebar-div">
+            <p>{Description}</p>
+            <div class="graphic">
+                <a href="{BlogURL}">
+                    <img class="bruno tt-bind" src="assets/bruno-clean.png">
+                </a>
+                <div class="tooltip">
+                    return to main page
+                </div>
+
+                <div class="buttons-div">
+
+                    <div class="main-star">
+                        <div id="main-star-bg"> </div>
+                        <img class="tt-bind" id="star-button" src="assets/primary-star.png">
+                    </div>
+                    <div class="tooltip">
+                        open menu
+                    </div>
+
+                    <div class="star-1">
+                        <div id="star-bg"> </div>
+                        <a class="tt-bind" href="{text:link 1}" target="_blank" rel="noopener noreferrer"><img
+                                id="star-img-1" src="assets/secondary-star.png"></a>
+                    </div>
+                    <div class="tooltip">
+                        link 1
+                    </div>
+
+                    <div class="star-2">
+                        <div id="star-bg"> </div>
+                        <a class="tt-bind" href="{text:link 2}" target="_blank" rel="noopener noreferrer"><img
+                                id="star-img-2" src="assets/secondary-star.png"></a>
+                    </div>
+                    <div class="tooltip">
+                        {text:link 2 description}
+                    </div>
+
+                    <div class="star-3">
+                        <div id="star-bg"> </div>
+                        <a class="tt-bind" href="{text:link 3}" target="_blank" rel="noopener noreferrer"><img
+                                id="star-img-3" src="assets/secondary-star.png"></a>
+                    </div>
+                    <div class="tooltip">
+                        {text:link 3 description}
+                    </div>
+
+                    <div class="star-4">
+                        <div id="star-bg"> </div>
+                        <a class="tt-bind" href="{text:link 4}" target="_blank" rel="noopener noreferrer"><img
+                                id="star-img-4" src="assets/secondary-star.png"></a>
+                    </div>
+                    <div class="tooltip">
+                        {text:link 4 description}
+                    </div>
+
+                </div> <!-- end for class: buttons-div -->
+            </div> <!-- end for class: graphic -->
+        </div> <!-- end for class: sidebar-div -->
+
+    </div> <!-- end for class: page -->
+
+    <!-- accordion for tags -->
+    <script>
+
+        var tagAcc = document.getElementsByClassName("tag-icon");
+        var i;
+
+        for (i = 0; i < tagAcc.length; i++) {
+            tagAcc[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                let panel = this.closest(".post-info").querySelector(".tags");
+
+                if (panel.style.maxHeight) {
+                    panel.style.maxHeight = null;
+                    panel.style.marginTop = "0px";
+                    panel.style.marginBottom = "0px";
+                    this.style.color = "var(--grey)";
+                } else {
+                    panel.style.maxHeight = panel.scrollHeight + "px";
+                    panel.style.marginTop = "1.7rem";
+                    panel.style.marginBottom = "-0.8rem";
+                    this.style.color = "var(--gold)";
+                }
+            });
+        }
+
+    </script>
+
+    <!-- responsive star buttons -->
+    <script>
+
+        const mainstar = document.querySelector(".main-star");
+        const starGrad = document.getElementById("main-star-bg");
+        const mainstarButton = document.getElementById("star-button");
+
+        const starOne = document.querySelector(".star-1");
+        const starTwo = document.querySelector(".star-2");
+        const starThree = document.querySelector(".star-3");
+        const starFour = document.querySelector(".star-4");
+
+        mainstarButton.addEventListener("click", function () {
+            mainstar.classList.toggle("menu");
+            starGrad.classList.toggle("menu");
+
+            starOne.classList.toggle("vis");
+            starTwo.classList.toggle("vis");
+            starThree.classList.toggle("vis");
+            starFour.classList.toggle("vis");
+        })
+
+    </script>
+
+    <!-- tooltips for stars -->
+    <script>
+        var tooltip = document.getElementsByClassName("tooltip");
+        var triggers = document.getElementsByClassName("tt-bind");
+        const buttonsDiv = document.querySelector(".buttons-div");
+
+        for (i = 0; i < triggers.length; i++) {
+
+            triggers[i].addEventListener("mouseenter", function () {
+                let tooltipFinal = this.parentElement.nextElementSibling;
+                tooltipFinal.classList.add("show");
+            });
+
+            triggers[i].addEventListener("mousemove", function (e) {
+                let tooltipFinal = this.parentElement.nextElementSibling;
+                tooltipFinal.style.transform = `translate(${e.clientX + 12}px, ${e.clientY + 12}px)`;
+                tooltipFinal.style.webkitTransform = `translate(${e.clientX + 12}px, ${e.clientY + 12}px)`;
+            });
+
+            triggers[i].addEventListener("mouseleave", function () {
+                let tooltipFinal = this.parentElement.nextElementSibling;
+                tooltipFinal.classList.remove("show");
+            });
+        };
+
+        const firstTooltip = document.querySelectorAll(".tooltip")[1];
+        const firstTrigger = document.querySelectorAll(".tt-bind")[1];
+
+        firstTrigger.addEventListener("click", function () {
+            firstTooltip.textContent = firstTooltip.textContent === "close menu" ? "open menu" : "close menu";
+        });
+    </script>
 
 </body>
 
